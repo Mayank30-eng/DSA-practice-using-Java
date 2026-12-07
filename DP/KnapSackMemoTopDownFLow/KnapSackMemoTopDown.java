@@ -1,6 +1,7 @@
 import java.util.Arrays;
 
 class Knapsack {
+    // class-level variable.which can be accessed anywhere in the class.
     static int[][] dp;
 
     static int knapsack(int[] wt, int[] val, int W, int n) {
